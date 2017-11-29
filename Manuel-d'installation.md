@@ -4,7 +4,8 @@ Linux:
 
     $ sudo apt-get install npm
     $ sudo apt-get install node
-Windows: Télécharger et installer NodeJS sur le site officiel
+Windows:
+ ## Télécharger et installer NodeJS :
     https://nodejs.org/en/download/
 
 # une fois que tous est installés, lancer  le serveur:
