@@ -1,1 +1,1 @@
-Bonjour, ici vous allez comprendre comment fonctionne Angular 2
+ce documentation explique le projet d'angular2
